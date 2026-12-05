@@ -1,0 +1,343 @@
+{
+  "timestamp": "2026-12-05T19:44:56.811777",
+  "data": {
+    "reddit": [],
+    "hackernews": [
+      {
+        "source": "Hacker News",
+        "title": "Your Attention Costs $100k",
+        "url": "https://tornikeo.com/your-attention-costs-100k/",
+        "score": 891,
+        "num_comments": 405,
+        "created_at": "2026-12-05T10:41:53",
+        "author": "tornikeo",
+        "hn_url": "https://news.ycombinator.com/item?id=50772169"
+      },
+      {
+        "source": "Hacker News",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "score": 787,
+        "num_comments": 403,
+        "created_at": "2026-12-05T00:32:42",
+        "author": "maplet",
+        "hn_url": "https://news.ycombinator.com/item?id=50768834"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "score": 672,
+        "num_comments": 305,
+        "created_at": "2026-12-05T06:44:19",
+        "author": "DeepLogin",
+        "hn_url": "https://news.ycombinator.com/item?id=50770970"
+      },
+      {
+        "source": "Hacker News",
+        "title": "California to require businesses to provide customers with human support",
+        "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+        "score": 546,
+        "num_comments": 330,
+        "created_at": "2026-12-05T08:00:58",
+        "author": "DeepLogin",
+        "hn_url": "https://news.ycombinator.com/item?id=50771319"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "score": 422,
+        "num_comments": 209,
+        "created_at": "2026-12-05T12:51:07",
+        "author": "throw0101d",
+        "hn_url": "https://news.ycombinator.com/item?id=50772977"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "score": 394,
+        "num_comments": 349,
+        "created_at": "2026-12-05T17:22:31",
+        "author": "aghuang",
+        "hn_url": "https://news.ycombinator.com/item?id=50775641"
+      },
+      {
+        "source": "Hacker News",
+        "title": "FreeHand",
+        "url": "https://microsoft.github.io/FreeHand/",
+        "score": 294,
+        "num_comments": 134,
+        "created_at": "2026-12-05T05:29:40",
+        "author": "jhack",
+        "hn_url": "https://news.ycombinator.com/item?id=50770612"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "score": 253,
+        "num_comments": 175,
+        "created_at": "2026-12-05T01:02:50",
+        "author": "lukaspetersson",
+        "hn_url": "https://news.ycombinator.com/item?id=50769052"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "score": 251,
+        "num_comments": 155,
+        "created_at": "2026-12-05T01:56:13",
+        "author": "xhevahir",
+        "hn_url": "https://news.ycombinator.com/item?id=50769342"
+      },
+      {
+        "source": "Hacker News",
+        "title": "BetterSPICE is a free SPICE circuit simulator",
+        "url": "https://bspicesim.com/",
+        "score": 227,
+        "num_comments": 84,
+        "created_at": "2026-12-05T04:52:49",
+        "author": "zdw",
+        "hn_url": "https://news.ycombinator.com/item?id=50770393"
+      },
+      {
+        "source": "Hacker News",
+        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "score": 193,
+        "num_comments": 101,
+        "created_at": "2026-12-05T10:43:18",
+        "author": "siguiriya",
+        "hn_url": "https://news.ycombinator.com/item?id=50772179"
+      },
+      {
+        "source": "Hacker News",
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+        "score": 192,
+        "num_comments": 74,
+        "created_at": "2026-12-05T04:34:53",
+        "author": "tukHelix",
+        "hn_url": "https://news.ycombinator.com/item?id=50770294"
+      },
+      {
+        "source": "Hacker News",
+        "title": "NSA, NIST, and post-quantum cryptography (2022)",
+        "url": "https://blog.cr.yp.to/20220805-nsa.html",
+        "score": 188,
+        "num_comments": 22,
+        "created_at": "2026-12-05T06:29:36",
+        "author": "frostbyte64",
+        "hn_url": "https://news.ycombinator.com/item?id=50770896"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Website where an animated cat generates your password",
+        "url": "https://www.catpassword.com",
+        "score": 169,
+        "num_comments": 61,
+        "created_at": "2026-12-05T13:49:49",
+        "author": "thunderbong",
+        "hn_url": "https://news.ycombinator.com/item?id=50773516"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "score": 168,
+        "num_comments": 60,
+        "created_at": "2026-12-05T15:38:36",
+        "author": "doener",
+        "hn_url": "https://news.ycombinator.com/item?id=50774578"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Tinybrowser: A browser running directly in the browser",
+        "url": "https://tinybrowser.ericc.ch/",
+        "score": 166,
+        "num_comments": 60,
+        "created_at": "2026-12-05T01:48:41",
+        "author": "auraham",
+        "hn_url": "https://news.ycombinator.com/item?id=50769304"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Why not rewrite ESLint in Rust?",
+        "url": "https://github.com/eslint/eslint/discussions/21626",
+        "score": 165,
+        "num_comments": 162,
+        "created_at": "2026-12-05T13:19:55",
+        "author": "ksec",
+        "hn_url": "https://news.ycombinator.com/item?id=50773224"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+        "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+        "score": 122,
+        "num_comments": 32,
+        "created_at": "2026-12-05T14:34:08",
+        "author": "gavinray",
+        "hn_url": "https://news.ycombinator.com/item?id=50773964"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenEMR Electronic Health Record Platform Under Siege",
+        "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+        "score": 98,
+        "num_comments": 31,
+        "created_at": "2026-12-05T12:37:21",
+        "author": "ersinesen",
+        "hn_url": "https://news.ycombinator.com/item?id=50772881"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+        "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+        "score": 89,
+        "num_comments": 14,
+        "created_at": "2026-12-05T17:09:04",
+        "author": "nickslaughter02",
+        "hn_url": "https://news.ycombinator.com/item?id=50775540"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "score": 85,
+        "num_comments": 46,
+        "created_at": "2026-12-05T13:06:08",
+        "author": "tosh",
+        "hn_url": "https://news.ycombinator.com/item?id=50773105"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+        "url": "https://rlvrbook.com/",
+        "score": 68,
+        "num_comments": 3,
+        "created_at": "2026-12-05T14:18:04",
+        "author": "jonbaer",
+        "hn_url": "https://news.ycombinator.com/item?id=50773827"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "score": 66,
+        "num_comments": 19,
+        "created_at": "2026-12-05T14:23:49",
+        "author": "rbanffy",
+        "hn_url": "https://news.ycombinator.com/item?id=50773867"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+        "url": "https://github.com/microtun/microtun-boot",
+        "score": 66,
+        "num_comments": 21,
+        "created_at": "2026-12-05T12:50:49",
+        "author": "dpeckett",
+        "hn_url": "https://news.ycombinator.com/item?id=50772972"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+        "score": 66,
+        "num_comments": 11,
+        "created_at": "2026-12-05T15:34:07",
+        "author": "ClearwayLaw",
+        "hn_url": "https://news.ycombinator.com/item?id=50774533"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+        "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+        "score": 52,
+        "num_comments": 27,
+        "created_at": "2026-12-05T14:00:02",
+        "author": "mvip",
+        "hn_url": "https://news.ycombinator.com/item?id=50773634"
+      }
+    ],
+    "youtube": [],
+    "rss": [
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "published_at": "2026-12-05T18:51:03",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "author": "Anthony Ha"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "Jensen Huang does not recall",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "published_at": "2026-12-05T16:45:11",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "author": "Anthony Ha"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "The Verge AI",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "published_at": "2026-12-05T15:00:00",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+        "author": "Nilay Patel"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "Wired AI",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "published_at": "2026-12-05T13:00:00",
+        "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+        "author": "Lily Hay Newman"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "published_at": "2026-12-05T01:29:08",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "author": "Julie Bort"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "published_at": "2026-12-05T00:14:47",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "author": "Julie Bort"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "published_at": "2026-12-04T22:07:35",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+        "author": "Kirsten Korosec"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "published_at": "2026-12-04T21:02:42",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "author": "Tim Fernholz"
+      }
+    ]
+  }
+}
