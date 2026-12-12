@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Hot Topics - 2026-12-12 04:56 UTC</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .timestamp {
+            opacity: 0.9;
+            font-size: 0.9em;
+        }
+
+        .summary-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .summary-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .trends {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .trend-tag {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .content-section {
+            padding: 30px;
+        }
+
+        .source-group {
+            margin-bottom: 40px;
+        }
+
+        .source-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .source-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+        }
+
+        .reddit-icon { background: #FF4500; }
+        .hn-icon { background: #FF6600; }
+        .youtube-icon { background: #FF0000; }
+        .rss-icon { background: #FFA500; }
+
+        .source-header h3 {
+            color: #333;
+            font-size: 1.5em;
+        }
+
+        .items-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .item-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .item-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .item-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .item-title a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .item-title a:hover {
+            color: #667eea;
+        }
+
+        .item-meta {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .meta-badge {
+            background: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+
+        .score { color: #FF4500; }
+        .views { color: #FF0000; }
+        .comments { color: #4CAF50; }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Tech Hot Topics Aggregator</h1>
+            <p class="timestamp">Last Updated: 2026-12-12 04:56 UTC</p>
+        </header>
+
+        <div class="summary-section">
+            <h2>📊 AI Analysis Summary</h2>
+            <p>Analysis temporarily unavailable</p>
+
+            <h3 style="margin-top: 25px; color: #667eea;">🎯 Top Trending Topics</h3>
+            <div class="trends">
+            </div>
+        </div>
+
+        <div class="summary-section">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Reddit Posts</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">31</div>
+                    <div class="stat-label">HN Stories</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">YouTube Videos</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">17</div>
+                    <div class="stat-label">RSS Articles</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <div class="source-group">
+                <div class="source-header">
+                    <div class="source-icon hn-icon">Y</div>
+                    <h3>Hacker News Top Stories</h3>
+                </div>
+                <div class="items-grid">
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 1889 points</span>
+                            <span class="meta-badge comments">💬 913 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50852005" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank">GPT-6.3 Astra</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 1256 points</span>
+                            <span class="meta-badge comments">💬 710 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50857431" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html" target="_blank">Is your son an open source AI hacker?</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 1109 points</span>
+                            <span class="meta-badge comments">💬 195 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50848787" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://openface.co/" target="_blank">OpenFace – A permanent archive for open-source AI models</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 934 points</span>
+                            <span class="meta-badge comments">💬 180 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50850418" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/" target="_blank">MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 531 points</span>
+                            <span class="meta-badge comments">💬 298 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50856761" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/" target="_blank">Compromising Global Passport, Visa and Immigration Systems</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 487 points</span>
+                            <span class="meta-badge comments">💬 164 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50850084" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://twitter.com/jcenters/status/2131159012800626885" target="_blank">Claude suspected I was removing DRM from Kindle books I own and shut itself down</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 396 points</span>
+                            <span class="meta-badge comments">💬 291 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50855390" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://cryptography-letter.ai" target="_blank">A Statement from Cryptography Researchers</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 389 points</span>
+                            <span class="meta-badge comments">💬 110 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50852427" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://twitter.com/GergelyOrosz/status/2131369752366821563" target="_blank">HashiCorp hasn't updated about the breach since 44 hours</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 384 points</span>
+                            <span class="meta-badge comments">💬 134 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50852885" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://twitter.com/GergelyOrosz/status/2131474363119800642" target="_blank">IBM banning communications about HashiCorp incident</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 369 points</span>
+                            <span class="meta-badge comments">💬 97 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50858627" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence" target="_blank">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 330 points</span>
+                            <span class="meta-badge comments">💬 136 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50859326" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://jank-lang.org/blog/2026-12-11-clojurenative/" target="_blank">Jank is being renamed to ClojureNative</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 327 points</span>
+                            <span class="meta-badge comments">💬 63 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50857365" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://portablemarkdown.com" target="_blank">Portable Markdown – A PDF Alternative</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 281 points</span>
+                            <span class="meta-badge comments">💬 133 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50859578" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://earendil.com/posts/radius/" target="_blank">Radius</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 262 points</span>
+                            <span class="meta-badge comments">💬 188 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50853931" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://moreisdifferent.blog/p/detecting-random-number-generator" target="_blank">Detecting unreported random number generation in scientific papers</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 207 points</span>
+                            <span class="meta-badge comments">💬 30 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50859662" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0" target="_blank">Crush v1.0</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 201 points</span>
+                            <span class="meta-badge comments">💬 129 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50856699" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.swissre.com/reinsurance/insights/waymo-safety.html" target="_blank">What insurance claims say about Waymo safety</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 194 points</span>
+                            <span class="meta-badge comments">💬 187 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50857341" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank">Cosmopolitan v5.0</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 192 points</span>
+                            <span class="meta-badge comments">💬 39 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50860580" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://arxiv.org/abs/2509.24372" target="_blank">Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 190 points</span>
+                            <span class="meta-badge comments">💬 39 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50855968" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny" target="_blank">Lean is cool, but have you heard of Dafny?</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge score">▲ 188 points</span>
+                            <span class="meta-badge comments">💬 59 comments</span>
+                            <span class="meta-badge"><a href="https://news.ycombinator.com/item?id=50856392" target="_blank">HN Discussion</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="source-group">
+                <div class="source-header">
+                    <div class="source-icon rss-icon">📰</div>
+                    <h3>Tech News from RSS Feeds</h3>
+                </div>
+                <div class="items-grid">
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" target="_blank">Zoox co-founder’s newest project is a shape-shifting delivery robot</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">TechCrunch AI</span>
+                            <span class="meta-badge">✍ Lucas Ropek</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank">Google’s SynthID Detector is checking for C2PA metadata now</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">The Verge AI</span>
+                            <span class="meta-badge">✍ Stevie Bonifield</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/" target="_blank">VMware now requires “entitlement-verified logins” to access support articles</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">Ars Technica</span>
+                            <span class="meta-badge">✍ Scharon Harding</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" target="_blank">SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">TechCrunch AI</span>
+                            <span class="meta-badge">✍ Tim De Chant</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank">OpenAI says GPT-6.3 Astra now natively understands video and audio</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">The Verge AI</span>
+                            <span class="meta-badge">✍ Emma Roth</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/" target="_blank">Why dim software factories are the way forward</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">MIT Technology Review</span>
+                            <span class="meta-badge">✍ Tariq Shaukat</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank">SpaceX-inspired heat pump startup raises $320M to cool data centers</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">TechCrunch AI</span>
+                            <span class="meta-badge">✍ Tim De Chant</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank">Sex, drugs, and security clearances: The trouble with nationalizing AI</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">TechCrunch AI</span>
+                            <span class="meta-badge">✍ Rebecca Bellan</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" target="_blank">Jensen Huang had another bad day in Congress</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">TechCrunch AI</span>
+                            <span class="meta-badge">✍ Russell Brandom</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore" target="_blank">The minimalist phones are starting to figure it out</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">The Verge AI</span>
+                            <span class="meta-badge">✍ David Pierce</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/" target="_blank">The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">MIT Technology Review</span>
+                            <span class="meta-badge">✍ Thomas Macaulay</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review" target="_blank">Meta’s Muse Charm is a little too cute</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">The Verge AI</span>
+                            <span class="meta-badge">✍ Allison Johnson</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" target="_blank">Elizabeth Warren is sharpening her knives for the AI industry</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">The Verge AI</span>
+                            <span class="meta-badge">✍ Lauren Feiner</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/" target="_blank">Four not-quite-breakthroughs that will shape 2027</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">MIT Technology Review</span>
+                            <span class="meta-badge">✍ Amy Nordrum</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" target="_blank">AI is infiltrating IVF. We don’t know if it’s actually helping.</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">MIT Technology Review</span>
+                            <span class="meta-badge">✍ Jessica Hamzelou</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" target="_blank">After outcry, Chamberlain decides it doesn’t own your data</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">The Verge AI</span>
+                            <span class="meta-badge">✍ Sean Hollister</span>
+                        </div>
+                    </div>
+                    <div class="item-card">
+                        <div class="item-title">
+                            <a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a>
+                        </div>
+                        <div class="item-meta">
+                            <span class="meta-badge">TechCrunch AI</span>
+                            <span class="meta-badge">✍ Ivan Mehta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>🤖 Powered by GitHub Actions + Google Gemini AI</p>
+            <p>Auto-updated every 12 hours</p>
+        </footer>
+    </div>
+</body>
+</html>
