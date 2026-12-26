@@ -1,0 +1,398 @@
+{
+  "timestamp": "2026-12-26T04:07:12.868598",
+  "data": {
+    "reddit": [],
+    "hackernews": [
+      {
+        "source": "Hacker News",
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "score": 834,
+        "num_comments": 280,
+        "created_at": "2026-12-25T18:01:56",
+        "author": "theanonymousone",
+        "hn_url": "https://news.ycombinator.com/item?id=51052051"
+      },
+      {
+        "source": "Hacker News",
+        "title": "The Grug Brained Developer (2022)",
+        "url": "https://grugbrain.dev/",
+        "score": 599,
+        "num_comments": 196,
+        "created_at": "2026-12-25T13:35:44",
+        "author": "tosh",
+        "hn_url": "https://news.ycombinator.com/item?id=51049398"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "score": 539,
+        "num_comments": 428,
+        "created_at": "2026-12-25T14:59:10",
+        "author": "aendruk",
+        "hn_url": "https://news.ycombinator.com/item?id=51050196"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Inference Cooperative",
+        "url": "https://docs.inference.coop/",
+        "score": 312,
+        "num_comments": 111,
+        "created_at": "2026-12-25T15:49:54",
+        "author": "ntnsndr",
+        "hn_url": "https://news.ycombinator.com/item?id=51050669"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Coinbase Hack – $80M+ Stolen",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+        "score": 284,
+        "num_comments": 106,
+        "created_at": "2026-12-25T14:24:43",
+        "author": "frostbyte64",
+        "hn_url": "https://news.ycombinator.com/item?id=51049880"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "score": 273,
+        "num_comments": 182,
+        "created_at": "2026-12-25T15:34:21",
+        "author": "dmitriisn",
+        "hn_url": "https://news.ycombinator.com/item?id=51050528"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "score": 260,
+        "num_comments": 146,
+        "created_at": "2026-12-25T19:58:31",
+        "author": "enraged_camel",
+        "hn_url": "https://news.ycombinator.com/item?id=51053188"
+      },
+      {
+        "source": "Hacker News",
+        "title": "KFC Japan breach exposes up to 17.45M app accounts",
+        "url": "https://japan.kfc.co.jp/news_release/8208",
+        "score": 241,
+        "num_comments": 169,
+        "created_at": "2026-12-25T11:12:12",
+        "author": "frostbyte64",
+        "hn_url": "https://news.ycombinator.com/item?id=51048325"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51053147",
+        "score": 235,
+        "num_comments": 425,
+        "created_at": "2026-12-25T19:53:20",
+        "author": "floweronthehill",
+        "hn_url": "https://news.ycombinator.com/item?id=51053147"
+      },
+      {
+        "source": "Hacker News",
+        "title": "C-Portify: USB-B to USB-C conversion kit",
+        "url": "https://github.com/1c3d1v3r/C-Portify",
+        "score": 161,
+        "num_comments": 32,
+        "created_at": "2026-12-25T09:12:35",
+        "author": "CTOSian",
+        "hn_url": "https://news.ycombinator.com/item?id=51047663"
+      },
+      {
+        "source": "Hacker News",
+        "title": "France suspends online fine payments after ANSSI confirms compromise",
+        "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+        "score": 156,
+        "num_comments": 53,
+        "created_at": "2026-12-25T12:52:34",
+        "author": "Michael_Kantor",
+        "hn_url": "https://news.ycombinator.com/item?id=51048999"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Jev 1.16",
+        "url": "https://typesafe.ai/blog/jev-1-16",
+        "score": 153,
+        "num_comments": 84,
+        "created_at": "2026-12-25T19:15:02",
+        "author": "solatic",
+        "hn_url": "https://news.ycombinator.com/item?id=51052794"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Challenging projects every programmer should try (2019)",
+        "url": "https://austinhenley.com/blog/challengingprojects.html",
+        "score": 150,
+        "num_comments": 78,
+        "created_at": "2026-12-25T18:26:27",
+        "author": "azhenley",
+        "hn_url": "https://news.ycombinator.com/item?id=51052301"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+        "score": 147,
+        "num_comments": 54,
+        "created_at": "2026-12-25T14:05:26",
+        "author": "vegetable",
+        "hn_url": "https://news.ycombinator.com/item?id=51049698"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: Christmas HN Edition?",
+        "url": "https://news.ycombinator.com/item?id=51050983",
+        "score": 147,
+        "num_comments": 57,
+        "created_at": "2026-12-25T16:21:43",
+        "author": "hmokiguess",
+        "hn_url": "https://news.ycombinator.com/item?id=51050983"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "url": "https://github.com/daedlock/hyperbox",
+        "score": 139,
+        "num_comments": 71,
+        "created_at": "2026-12-25T20:26:59",
+        "author": "aiNohY6g",
+        "hn_url": "https://news.ycombinator.com/item?id=51053511"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "score": 136,
+        "num_comments": 12,
+        "created_at": "2026-12-25T18:32:19",
+        "author": "tosh",
+        "hn_url": "https://news.ycombinator.com/item?id=51052363"
+      },
+      {
+        "source": "Hacker News",
+        "title": "A proposal for a new KDE design system",
+        "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+        "score": 130,
+        "num_comments": 75,
+        "created_at": "2026-12-25T04:38:21",
+        "author": "luyu_wu",
+        "hn_url": "https://news.ycombinator.com/item?id=51046184"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Hy4.1 Flash",
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "score": 130,
+        "num_comments": 36,
+        "created_at": "2026-12-25T19:50:33",
+        "author": "tosh",
+        "hn_url": "https://news.ycombinator.com/item?id=51053113"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "score": 125,
+        "num_comments": 69,
+        "created_at": "2026-12-25T23:17:07",
+        "author": "crab2",
+        "hn_url": "https://news.ycombinator.com/item?id=51054983"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Post-Millennium Problem 1",
+        "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+        "score": 119,
+        "num_comments": 50,
+        "created_at": "2026-12-25T14:11:51",
+        "author": "lokicik",
+        "hn_url": "https://news.ycombinator.com/item?id=51049767"
+      },
+      {
+        "source": "Hacker News",
+        "title": "I Built a Ruby Compiler",
+        "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "score": 117,
+        "num_comments": 65,
+        "created_at": "2026-12-25T20:05:39",
+        "author": "azhenley",
+        "hn_url": "https://news.ycombinator.com/item?id=51053272"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+        "url": "https://news.ycombinator.com/item?id=51050386",
+        "score": 110,
+        "num_comments": 85,
+        "created_at": "2026-12-25T15:19:36",
+        "author": "fandorin",
+        "hn_url": "https://news.ycombinator.com/item?id=51050386"
+      },
+      {
+        "source": "Hacker News",
+        "title": "World's largest telescope dome perform its first half-turn",
+        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "score": 99,
+        "num_comments": 36,
+        "created_at": "2026-12-25T17:57:49",
+        "author": "Tomte",
+        "hn_url": "https://news.ycombinator.com/item?id=51051998"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Bash is the only tool a coding agent needs",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "score": 84,
+        "num_comments": 76,
+        "created_at": "2026-12-26T00:25:10",
+        "author": "hkpatel",
+        "hn_url": "https://news.ycombinator.com/item?id=51055600"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Dolphin Progress Release 2612",
+        "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "score": 76,
+        "num_comments": 15,
+        "created_at": "2026-12-26T00:37:41",
+        "author": "exploraz",
+        "hn_url": "https://news.ycombinator.com/item?id=51055724"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Leonard Bernstein – What is a Melody? [video]",
+        "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+        "score": 75,
+        "num_comments": 11,
+        "created_at": "2026-12-25T17:44:51",
+        "author": "thunderbong",
+        "hn_url": "https://news.ycombinator.com/item?id=51051835"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+        "url": "https://rejigged.app/",
+        "score": 75,
+        "num_comments": 22,
+        "created_at": "2026-12-25T16:49:28",
+        "author": "watersb1323",
+        "hn_url": "https://news.ycombinator.com/item?id=51051252"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "score": 73,
+        "num_comments": 10,
+        "created_at": "2026-12-25T17:48:18",
+        "author": "johnnysilicio",
+        "hn_url": "https://news.ycombinator.com/item?id=51051890"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+        "score": 73,
+        "num_comments": 85,
+        "created_at": "2026-12-26T01:55:21",
+        "author": "doener",
+        "hn_url": "https://news.ycombinator.com/item?id=51056347"
+      },
+      {
+        "source": "Hacker News",
+        "title": "150 Years of the Telephone",
+        "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "score": 67,
+        "num_comments": 19,
+        "created_at": "2026-12-25T22:34:07",
+        "author": "sohkamyung",
+        "hn_url": "https://news.ycombinator.com/item?id=51054657"
+      },
+      {
+        "source": "Hacker News",
+        "title": "A V.92 software modem that connects to real modems, plus the BBS",
+        "url": "https://github.com/D-Modem",
+        "score": 59,
+        "num_comments": 12,
+        "created_at": "2026-12-25T10:52:14",
+        "author": "rmoriz",
+        "hn_url": "https://news.ycombinator.com/item?id=51048204"
+      },
+      {
+        "source": "Hacker News",
+        "title": "The Teletext Museum",
+        "url": "https://teletext.mb21.co.uk/",
+        "score": 58,
+        "num_comments": 14,
+        "created_at": "2026-12-25T12:03:11",
+        "author": "reqo",
+        "hn_url": "https://news.ycombinator.com/item?id=51048642"
+      },
+      {
+        "source": "Hacker News",
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "score": 56,
+        "num_comments": 2,
+        "created_at": "2026-12-25T17:35:19",
+        "author": "saikatsg",
+        "hn_url": "https://news.ycombinator.com/item?id=51051727"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+        "url": "https://github.com/ErikHellman/kiri/",
+        "score": 55,
+        "num_comments": 47,
+        "created_at": "2026-12-25T17:15:56",
+        "author": "ehellman",
+        "hn_url": "https://news.ycombinator.com/item?id=51051509"
+      },
+      {
+        "source": "Hacker News",
+        "title": "What makes a quantum programming language?",
+        "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+        "score": 51,
+        "num_comments": 10,
+        "created_at": "2026-12-25T17:59:16",
+        "author": "todsacerdoti",
+        "hn_url": "https://news.ycombinator.com/item?id=51052017"
+      }
+    ],
+    "youtube": [],
+    "rss": [
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "published_at": "2026-12-25T23:25:29",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "author": "Rebecca Bellan"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "The Verge AI",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "published_at": "2026-12-25T12:00:00",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+        "author": "Elizabeth Lopatto"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "MIT Technology Review",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "published_at": "2026-12-25T10:00:00",
+        "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+        "author": "Carrie Arnold"
+      }
+    ]
+  }
+}
