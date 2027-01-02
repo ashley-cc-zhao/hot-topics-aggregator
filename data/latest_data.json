@@ -1,0 +1,376 @@
+{
+  "timestamp": "2027-01-02T04:27:04.389543",
+  "data": {
+    "reddit": [],
+    "hackernews": [
+      {
+        "source": "Hacker News",
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "score": 929,
+        "num_comments": 203,
+        "created_at": "2027-01-01T12:46:10",
+        "author": "michalc",
+        "hn_url": "https://news.ycombinator.com/item?id=51146184"
+      },
+      {
+        "source": "Hacker News",
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "score": 732,
+        "num_comments": 242,
+        "created_at": "2027-01-01T17:06:58",
+        "author": "lasajar",
+        "hn_url": "https://news.ycombinator.com/item?id=51148915"
+      },
+      {
+        "source": "Hacker News",
+        "title": "What if the bottleneck is software demand, not supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "score": 523,
+        "num_comments": 476,
+        "created_at": "2027-01-01T15:43:02",
+        "author": "lokicik",
+        "hn_url": "https://news.ycombinator.com/item?id=51147917"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "score": 460,
+        "num_comments": 945,
+        "created_at": "2027-01-01T13:04:49",
+        "author": "DGAP",
+        "hn_url": "https://news.ycombinator.com/item?id=51146328"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+        "score": 438,
+        "num_comments": 389,
+        "created_at": "2027-01-01T15:04:49",
+        "author": "kordlessagain",
+        "hn_url": "https://news.ycombinator.com/item?id=51147543"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "score": 388,
+        "num_comments": 347,
+        "created_at": "2027-01-01T14:12:19",
+        "author": "newswangerd",
+        "hn_url": "https://news.ycombinator.com/item?id=51147014"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Tell HN: Travis CI shutting down by July 2027",
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "score": 356,
+        "num_comments": 93,
+        "created_at": "2027-01-01T18:48:35",
+        "author": "smsm42",
+        "hn_url": "https://news.ycombinator.com/item?id=51150413"
+      },
+      {
+        "source": "Hacker News",
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "score": 341,
+        "num_comments": 116,
+        "created_at": "2027-01-01T08:13:18",
+        "author": "felineflock",
+        "hn_url": "https://news.ycombinator.com/item?id=51144190"
+      },
+      {
+        "source": "Hacker News",
+        "title": "The frustrations of Show HN in the AI age",
+        "url": "https://timjansen.id/p/feed/post/21",
+        "score": 327,
+        "num_comments": 196,
+        "created_at": "2027-01-01T15:42:20",
+        "author": "tjansen",
+        "hn_url": "https://news.ycombinator.com/item?id=51147905"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "score": 279,
+        "num_comments": 100,
+        "created_at": "2027-01-01T16:38:30",
+        "author": "ModelForge",
+        "hn_url": "https://news.ycombinator.com/item?id=51148557"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Welp, my thesis problem is probably solved now",
+        "url": "https://juliptic.github.io/posts/2026/12/welp/",
+        "score": 218,
+        "num_comments": 185,
+        "created_at": "2027-01-01T09:35:36",
+        "author": "azhenley",
+        "hn_url": "https://news.ycombinator.com/item?id=51144680"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Chongqing on Cyberpunk 35mm",
+        "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+        "score": 215,
+        "num_comments": 57,
+        "created_at": "2027-01-01T16:32:13",
+        "author": "zdw",
+        "hn_url": "https://news.ycombinator.com/item?id=51148479"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
+        "score": 193,
+        "num_comments": 99,
+        "created_at": "2027-01-01T13:29:19",
+        "author": "mattgodbolt",
+        "hn_url": "https://news.ycombinator.com/item?id=51146566"
+      },
+      {
+        "source": "Hacker News",
+        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "score": 181,
+        "num_comments": 61,
+        "created_at": "2027-01-01T20:14:16",
+        "author": "ChrisArchitect",
+        "hn_url": "https://news.ycombinator.com/item?id=51151577"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Public Domain Day 2027 in Literature",
+        "url": "https://standardebooks.org/blog/public-domain-day-2027",
+        "score": 178,
+        "num_comments": 33,
+        "created_at": "2027-01-01T15:09:29",
+        "author": "contact9879",
+        "hn_url": "https://news.ycombinator.com/item?id=51147592"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "score": 175,
+        "num_comments": 31,
+        "created_at": "2027-01-01T20:54:03",
+        "author": "freelaptops",
+        "hn_url": "https://news.ycombinator.com/item?id=51152038"
+      },
+      {
+        "source": "Hacker News",
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "url": "https://www.petervijeh.com/projects/iran-strike",
+        "score": 163,
+        "num_comments": 72,
+        "created_at": "2027-01-02T01:59:26",
+        "author": "p-s-v",
+        "hn_url": "https://news.ycombinator.com/item?id=51155182"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "score": 129,
+        "num_comments": 23,
+        "created_at": "2027-01-02T02:42:33",
+        "author": "loganfrederick",
+        "hn_url": "https://news.ycombinator.com/item?id=51155532"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: What hidden gems did you ship in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51144935",
+        "score": 118,
+        "num_comments": 281,
+        "created_at": "2027-01-01T10:08:26",
+        "author": "philbo",
+        "hn_url": "https://news.ycombinator.com/item?id=51144935"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Crusader Kings III and AI Use",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+        "score": 104,
+        "num_comments": 145,
+        "created_at": "2027-01-01T16:24:32",
+        "author": "atom058",
+        "hn_url": "https://news.ycombinator.com/item?id=51148392"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Functor, Applicative, Monad",
+        "url": "https://vitez.me/functor-applicative-monad",
+        "score": 97,
+        "num_comments": 55,
+        "created_at": "2027-01-01T16:00:09",
+        "author": "todsacerdoti",
+        "hn_url": "https://news.ycombinator.com/item?id=51148099"
+      },
+      {
+        "source": "Hacker News",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "score": 95,
+        "num_comments": 39,
+        "created_at": "2027-01-02T01:14:47",
+        "author": "simonw",
+        "hn_url": "https://news.ycombinator.com/item?id=51154827"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: Print magazines worth supporting?",
+        "url": "https://news.ycombinator.com/item?id=51149801",
+        "score": 94,
+        "num_comments": 145,
+        "created_at": "2027-01-01T18:06:48",
+        "author": "hentrep",
+        "hn_url": "https://news.ycombinator.com/item?id=51149801"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Is there anything left in the dream of cold fusion?",
+        "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+        "score": 77,
+        "num_comments": 126,
+        "created_at": "2027-01-01T22:25:11",
+        "author": "bcaulfield",
+        "hn_url": "https://news.ycombinator.com/item?id=51153027"
+      },
+      {
+        "source": "Hacker News",
+        "title": "6K Monitors",
+        "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+        "score": 76,
+        "num_comments": 109,
+        "created_at": "2027-01-01T16:26:24",
+        "author": "edward",
+        "hn_url": "https://news.ycombinator.com/item?id=51148415"
+      },
+      {
+        "source": "Hacker News",
+        "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+        "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+        "score": 69,
+        "num_comments": 7,
+        "created_at": "2027-01-01T16:58:18",
+        "author": "titusblair",
+        "hn_url": "https://news.ycombinator.com/item?id=51148809"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Weirdstuff Warehouse Reopens",
+        "url": "https://weirdstuff.com/",
+        "score": 63,
+        "num_comments": 18,
+        "created_at": "2027-01-01T22:17:40",
+        "author": "bananaboy",
+        "hn_url": "https://news.ycombinator.com/item?id=51152947"
+      },
+      {
+        "source": "Hacker News",
+        "title": "2026 Letter",
+        "url": "https://danwang.co/2026-letter/",
+        "score": 63,
+        "num_comments": 9,
+        "created_at": "2027-01-01T18:57:19",
+        "author": "tangled",
+        "hn_url": "https://news.ycombinator.com/item?id=51150548"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Fil-C's Legacy Capability Models",
+        "url": "https://fil-c.org/legacy_capability_models",
+        "score": 61,
+        "num_comments": 2,
+        "created_at": "2027-01-01T20:03:12",
+        "author": "pizlonator",
+        "hn_url": "https://news.ycombinator.com/item?id=51151467"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenAudible has been discontinued",
+        "url": "https://openaudible.org/",
+        "score": 56,
+        "num_comments": 27,
+        "created_at": "2027-01-02T00:52:42",
+        "author": "lousando",
+        "hn_url": "https://news.ycombinator.com/item?id=51154626"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Happy Super Prime 2027 New Year to All",
+        "url": "https://t5k.org/curios/page.php?number_id=6053386",
+        "score": 53,
+        "num_comments": 4,
+        "created_at": "2027-01-01T13:37:24",
+        "author": "telesilla",
+        "hn_url": "https://news.ycombinator.com/item?id=51146651"
+      },
+      {
+        "source": "Hacker News",
+        "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+        "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+        "score": 51,
+        "num_comments": 22,
+        "created_at": "2027-01-01T16:00:15",
+        "author": "vunderba",
+        "hn_url": "https://news.ycombinator.com/item?id=51148101"
+      }
+    ],
+    "youtube": [],
+    "rss": [
+      {
+        "source": "RSS Feed",
+        "feed_name": "The Verge AI",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "published_at": "2027-01-01T21:08:31",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+        "author": "Sean Hollister"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "TechCrunch AI",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "published_at": "2027-01-01T18:00:00",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "author": "Aisha Malik"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "The Verge AI",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "published_at": "2027-01-01T16:56:47",
+        "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+        "author": "Emma Roth"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "The Verge AI",
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "published_at": "2027-01-01T13:00:00",
+        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+        "author": "Hayden Field"
+      },
+      {
+        "source": "RSS Feed",
+        "feed_name": "MIT Technology Review",
+        "title": "Until breathing feels good",
+        "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+        "published_at": "2027-01-01T10:00:00",
+        "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+        "author": "Rich Larson"
+      }
+    ]
+  }
+}
